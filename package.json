@@ -1,0 +1,13 @@
+{
+  "name": "ridge-run",
+  "version": "0.1.0",
+  "description": "First-person mountain bike descent in the browser. three.js, no build step.",
+  "scripts": {
+    "start": "node serve.mjs"
+  },
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:titomitto/ridge-run",
+  "homepage": "https://titomitto.github.io/ridge-run/"
+}
